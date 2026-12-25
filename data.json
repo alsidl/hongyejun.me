@@ -1,0 +1,66 @@
+{
+ "title": "Melted winter",
+ "main": [
+  {
+   "src": "@he",
+   "x": 0.53,
+   "y": 0,
+   "z": 1,
+   "mx": 0.5,
+   "mz": 1.17
+  },
+  {
+   "src": "@she",
+   "x": 0.56,
+   "y": 0,
+   "z": 1.03,
+   "mx": 0.435,
+   "mz": 1.06
+  }
+ ],
+ "pair": {
+  "left": "@pa",
+  "right": "@pb",
+  "lines": "내가 여기 있는 거? 아니면...\n...내가 너한테 미쳐있는 거, 어느 쪽인데."
+ },
+ "posts": [
+  {
+   "t": "첫눈",
+   "b": ""
+  }
+ ],
+ "photos": [
+  {
+   "src": "@p1",
+   "w": 1206,
+   "h": 820
+  }
+ ],
+ "banners": [
+  {
+   "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScyMDAnIGhlaWdodD0nNDAnPjxyZWN0IHdpZHRoPScyMDAnIGhlaWdodD0nNDAnIGZpbGw9JyNlZWYzZjYnLz48dGV4dCB4PScxMDAnIHk9JzI1JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nR2VvcmdpYSxzZXJpZicgZm9udC1zaXplPScxNCcgbGV0dGVyLXNwYWNpbmc9JzInIGZpbGw9JyMyODMyM2EnPnNub3c8L3RleHQ+PC9zdmc+",
+   "url": ""
+  },
+  {
+   "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScyMDAnIGhlaWdodD0nNDAnPjxyZWN0IHdpZHRoPScyMDAnIGhlaWdodD0nNDAnIGZpbGw9JyMwZDE2MjYnLz48Y2lyY2xlIGN4PScyOCcgY3k9JzIwJyByPSc5JyBmaWxsPScjZGNlOWZhJy8+PGNpcmNsZSBjeD0nMzInIGN5PScxOCcgcj0nOC41JyBmaWxsPScjMGQxNjI2Jy8+PHRleHQgeD0nMTAwJyB5PScyNScgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J0dlb3JnaWEsc2VyaWYnIGZvbnQtc2l6ZT0nMTQnIGxldHRlci1zcGFjaW5nPScyJyBmaWxsPScjY2ZlMGY1Jz5tb29uPC90ZXh0Pjwvc3ZnPg==",
+   "url": ""
+  },
+  {
+   "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScyMDAnIGhlaWdodD0nNDAnPjxyZWN0IHdpZHRoPScyMDAnIGhlaWdodD0nNDAnIGZpbGw9JyMyYTE1MjAnLz48dGV4dCB4PScxMDAnIHk9JzI1JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nR2VvcmdpYSxzZXJpZicgZm9udC1zaXplPScxNCcgbGV0dGVyLXNwYWNpbmc9JzInIGZpbGw9JyNmMGM2ZDMnPnJvb208L3RleHQ+PC9zdmc+",
+   "url": ""
+  }
+ ],
+ "design": {
+  "font": "나눔명조",
+  "accent": "#7fd0ff",
+  "glass": 50,
+  "snow": 30,
+  "speed": 38,
+  "star": 55,
+  "rest": "옅게",
+  "swap": 1.4,
+  "lap": 12,
+  "drag": true,
+  "intro": true
+ }
+}
