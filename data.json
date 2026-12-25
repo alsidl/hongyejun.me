@@ -36,7 +36,12 @@
    "h": 820
   }
  ],
- "banners": [],
+ "banners": [
+  {
+   "src": "img/my2zsn9b0.webp",
+   "url": "https://석영.love/"
+  }
+ ],
  "bgm": {
   "list": [
    {
