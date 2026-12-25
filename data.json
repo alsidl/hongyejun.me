@@ -37,6 +37,16 @@
   }
  ],
  "banners": [],
+ "bgm": {
+  "list": [
+   {
+    "src": "bgm/my2zgt3t0.mp3",
+    "t": "Universe at Dawn"
+   }
+  ],
+  "vol": 36,
+  "auto": true
+ },
  "design": {
   "font": "나눔명조",
   "accent": "#7fd0ff",
@@ -47,6 +57,7 @@
   "rest": "옅게",
   "swap": 1.4,
   "lap": 12,
+  "cols": 3,
   "drag": true,
   "intro": true
  }
