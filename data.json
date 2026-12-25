@@ -36,20 +36,7 @@
    "h": 820
   }
  ],
- "banners": [
-  {
-   "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScyMDAnIGhlaWdodD0nNDAnPjxyZWN0IHdpZHRoPScyMDAnIGhlaWdodD0nNDAnIGZpbGw9JyNlZWYzZjYnLz48dGV4dCB4PScxMDAnIHk9JzI1JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nR2VvcmdpYSxzZXJpZicgZm9udC1zaXplPScxNCcgbGV0dGVyLXNwYWNpbmc9JzInIGZpbGw9JyMyODMyM2EnPnNub3c8L3RleHQ+PC9zdmc+",
-   "url": ""
-  },
-  {
-   "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScyMDAnIGhlaWdodD0nNDAnPjxyZWN0IHdpZHRoPScyMDAnIGhlaWdodD0nNDAnIGZpbGw9JyMwZDE2MjYnLz48Y2lyY2xlIGN4PScyOCcgY3k9JzIwJyByPSc5JyBmaWxsPScjZGNlOWZhJy8+PGNpcmNsZSBjeD0nMzInIGN5PScxOCcgcj0nOC41JyBmaWxsPScjMGQxNjI2Jy8+PHRleHQgeD0nMTAwJyB5PScyNScgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J0dlb3JnaWEsc2VyaWYnIGZvbnQtc2l6ZT0nMTQnIGxldHRlci1zcGFjaW5nPScyJyBmaWxsPScjY2ZlMGY1Jz5tb29uPC90ZXh0Pjwvc3ZnPg==",
-   "url": ""
-  },
-  {
-   "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScyMDAnIGhlaWdodD0nNDAnPjxyZWN0IHdpZHRoPScyMDAnIGhlaWdodD0nNDAnIGZpbGw9JyMyYTE1MjAnLz48dGV4dCB4PScxMDAnIHk9JzI1JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nR2VvcmdpYSxzZXJpZicgZm9udC1zaXplPScxNCcgbGV0dGVyLXNwYWNpbmc9JzInIGZpbGw9JyNmMGM2ZDMnPnJvb208L3RleHQ+PC9zdmc+",
-   "url": ""
-  }
- ],
+ "banners": [],
  "design": {
   "font": "나눔명조",
   "accent": "#7fd0ff",
